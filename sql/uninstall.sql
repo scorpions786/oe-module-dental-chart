@@ -1,0 +1,3 @@
+-- Remove Dental Chart module table
+-- Intentionally commented out by default to protect clinical documentation on uninstall.
+-- DROP TABLE IF EXISTS `form_oe_dental_chart`;
