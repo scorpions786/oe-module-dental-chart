@@ -1,6 +1,6 @@
 # Dental Chart (SVG/JSON) Module
 
-A modern OpenEMR 8.x custom module providing an interactive **FDI adult dental chart (11–48)** built with inline SVG and structured JSON — replacing legacy Smarty clickmap forms (`dentalmap`).
+A modern OpenEMR 8.x custom module providing an interactive **FDI adult dental chart (11â€“48)** built with inline SVG and structured JSON â€” replacing legacy Smarty clickmap forms (`dentalmap`).
 
 ## Features
 - Interactive SVG odontogram (no Smarty templates, no bitmap clickmaps, no inline JS).
@@ -13,3 +13,6 @@ A modern OpenEMR 8.x custom module providing an interactive **FDI adult dental c
 - CSRF verification via `CsrfUtils` + `SessionWrapperFactory`.
 - Strict server-side allowlist validation on every FDI tooth code and status value.
 - All database access uses parameterized `QueryUtils` queries.
+## Contributors
+- [scorpions786](https://github.com/scorpions786)
+- [Surdok](https://github.com/Surdok)
